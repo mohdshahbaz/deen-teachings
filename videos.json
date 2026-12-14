@@ -1,0 +1,154 @@
+{
+  "site": {
+    "name": "Deen Teachings",
+    "tagline": "Short, beautiful stories from the Qur'an and Hadith for curious young hearts.",
+    "channels": {
+      "youtube": "",
+      "instagram": "",
+      "facebook": "",
+      "whatsapp": ""
+    }
+  },
+  "categories": [
+    { "id": "musa", "label": "Prophet Musa", "emoji": "🌊" },
+    { "id": "khidr", "label": "Musa & Khidr", "emoji": "⛵" },
+    { "id": "hadith", "label": "Hadith", "emoji": "📖" },
+    { "id": "urdu", "label": "Urdu", "emoji": "🗣️" }
+  ],
+  "series": [
+    {
+      "id": "musa-khidr",
+      "title": "The Journey of Musa & Khidr",
+      "description": "A three-part illustrated story about patience, trust and wisdom.",
+      "videos": ["musa-khidr-part-1", "musa-khidr-part-2", "musa-khidr-part-3"]
+    },
+    {
+      "id": "musa-urdu",
+      "title": "Musa (peace be upon him) — Urdu Series",
+      "description": "The story of Prophet Musa told in three short Urdu episodes.",
+      "videos": ["musa-urdu-part-1", "musa-urdu-part-2", "musa-urdu-part-3"]
+    }
+  ],
+  "videos": [
+    {
+      "id": "musa-khidr-part-1",
+      "title": "Where the Two Seas Meet",
+      "subtitle": "Musa & Khidr · Part 1",
+      "language": "Urdu",
+      "categories": ["khidr", "urdu"],
+      "file": "videos/musa-khidr-part-1.mp4",
+      "poster": "posters/musa-khidr-part-1.jpg",
+      "duration": 63
+    },
+    {
+      "id": "musa-khidr-part-2",
+      "title": "The Boat and the Little Sparrow",
+      "subtitle": "Musa & Khidr · Part 2",
+      "language": "Urdu",
+      "categories": ["khidr", "urdu"],
+      "file": "videos/musa-khidr-part-2.mp4",
+      "poster": "posters/musa-khidr-part-2.jpg",
+      "duration": 71
+    },
+    {
+      "id": "musa-khidr-part-3",
+      "title": "The Wall That Was Falling",
+      "subtitle": "Musa & Khidr · Part 3",
+      "language": "Urdu",
+      "categories": ["khidr", "urdu"],
+      "file": "videos/musa-khidr-part-3.mp4",
+      "poster": "posters/musa-khidr-part-3.jpg",
+      "duration": 64
+    },
+    {
+      "id": "musa-urdu-part-1",
+      "title": "Baby Musa on the River",
+      "subtitle": "Musa Series · Part 1",
+      "language": "Urdu",
+      "categories": ["musa", "urdu"],
+      "file": "videos/musa-urdu-part-1.mp4",
+      "poster": "posters/musa-urdu-part-1.jpg",
+      "duration": 45
+    },
+    {
+      "id": "musa-urdu-part-2",
+      "title": "The Call at Mount Tur",
+      "subtitle": "Musa Series · Part 2",
+      "language": "Urdu",
+      "categories": ["musa", "urdu"],
+      "file": "videos/musa-urdu-part-2.mp4",
+      "poster": "posters/musa-urdu-part-2.jpg",
+      "duration": 40
+    },
+    {
+      "id": "musa-urdu-part-3",
+      "title": "The Sea Splits Open",
+      "subtitle": "Musa Series · Part 3",
+      "language": "Urdu",
+      "categories": ["musa", "urdu"],
+      "file": "videos/musa-urdu-part-3.mp4",
+      "poster": "posters/musa-urdu-part-3.jpg",
+      "duration": 42
+    },
+    {
+      "id": "three-lessons-musa-sea",
+      "title": "3 Lessons from Musa at the Sea",
+      "subtitle": "Save this for a hard day",
+      "language": "English",
+      "categories": ["musa"],
+      "file": "videos/three-lessons-musa-sea.mp4",
+      "poster": "posters/three-lessons-musa-sea.jpg",
+      "duration": 45
+    },
+    {
+      "id": "my-lord-is-with-me",
+      "title": "“My Lord Is With Me”",
+      "subtitle": "Qur'an · Ash-Shu'ara 26:62",
+      "language": "Arabic · English",
+      "categories": ["musa"],
+      "file": "videos/my-lord-is-with-me.mp4",
+      "poster": "posters/my-lord-is-with-me.jpg",
+      "duration": 20
+    },
+    {
+      "id": "we-will-be-overtaken",
+      "title": "“We Will Surely Be Overtaken!”",
+      "subtitle": "Qur'an · Ash-Shu'ara 26:61–63",
+      "language": "English",
+      "categories": ["musa"],
+      "file": "videos/we-will-be-overtaken.mp4",
+      "poster": "posters/we-will-be-overtaken.jpg",
+      "duration": 24
+    },
+    {
+      "id": "pharaoh-and-the-sea",
+      "title": "Pharaoh Chases Musa to the Sea",
+      "subtitle": "A story of trust in Allah",
+      "language": "Arabic · English",
+      "categories": ["musa"],
+      "file": "videos/pharaoh-and-the-sea.mp4",
+      "poster": "posters/pharaoh-and-the-sea.jpg",
+      "duration": 48
+    },
+    {
+      "id": "musa-urdu-reel",
+      "title": "Musa at the Sea (Urdu)",
+      "subtitle": "Qur'an 26:61",
+      "language": "Urdu",
+      "categories": ["musa", "urdu"],
+      "file": "videos/musa-urdu-reel.mp4",
+      "poster": "posters/musa-urdu-reel.jpg",
+      "duration": 29
+    },
+    {
+      "id": "love-for-your-brother",
+      "title": "Love for Your Brother",
+      "subtitle": "Hadith · Sahih al-Bukhari",
+      "language": "Arabic",
+      "categories": ["hadith"],
+      "file": "videos/love-for-your-brother.mp4",
+      "poster": "posters/love-for-your-brother.jpg",
+      "duration": 17
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Deen Teachings — Islamic stories for kids</title>
+  <meta name="description" content="Short, beautiful animated stories from the Qur'an and Hadith for kids and families.">
+  <meta name="theme-color" content="#1565d8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Deen Teachings — Islamic stories for kids">
+  <meta property="og:description" content="Short, beautiful animated stories from the Qur'an and Hadith for kids and families.">
+  <meta property="og:image" content="assets/logo.png">
+  <link rel="icon" type="image/png" href="assets/logo.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,400;0,500;0,700;0,900;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="sky" aria-hidden="true">
+    <span class="twinkle" style="--x:8%;--y:12%;--d:0s">✦</span>
+    <span class="twinkle" style="--x:22%;--y:30%;--d:1.2s">✧</span>
+    <span class="twinkle" style="--x:78%;--y:10%;--d:.6s">✦</span>
+    <span class="twinkle" style="--x:90%;--y:34%;--d:1.8s">✧</span>
+    <span class="twinkle" style="--x:60%;--y:22%;--d:2.4s">✦</span>
+  </div>
+
+  <header class="hero">
+    <nav class="topbar">
+      <a class="brand" href="#">
+        <img src="assets/logo.png" alt="" width="48" height="48">
+        <span>Deen Teachings</span>
+      </a>
+      <div class="channels" id="topChannels"></div>
+    </nav>
+
+    <div class="hero-body">
+      <div class="hero-text">
+        <p class="pill">✨ Stories for little hearts</p>
+        <h1>Learn, wonder &amp; grow with <span class="hl">Deen Teachings</span></h1>
+        <p class="tagline" id="tagline">Short, beautiful stories from the Qur'an and Hadith for curious young hearts.</p>
+        <div class="hero-cta">
+          <a class="btn btn-sun" href="#watch">▶ Start watching</a>
+          <a class="btn btn-ghost" href="#follow">Follow us</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="moon"></div>
+        <img class="hero-logo" src="assets/logo.png" alt="">
+        <div class="cloud c1"></div>
+        <div class="cloud c2"></div>
+      </div>
+    </div>
+    <svg class="wave" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M0,64 C240,128 480,0 720,48 C960,96 1200,16 1440,64 L1440,120 L0,120 Z"></path>
+    </svg>
+  </header>
+
+  <main>
+    <section id="watch" class="section">
+      <h2 class="section-title"><span class="emoji">🎬</span> Watch our reels</h2>
+      <div class="chips" id="chips" role="tablist" aria-label="Filter videos"></div>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="series" class="section series-section"></section>
+
+    <section id="follow" class="section follow">
+      <h2 class="section-title"><span class="emoji">💙</span> Find us everywhere</h2>
+      <p class="follow-text">New stories every week on your favourite apps. Tap to follow and share with family and friends!</p>
+      <div class="follow-grid" id="followGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <img src="assets/logo.png" alt="Deen Teachings logo" width="56" height="56">
+    <p>© <span id="year"></span> Deen Teachings · Made with love for little learners</p>
+  </footer>
+
+  <dialog class="player" id="player" aria-label="Video player">
+    <div class="player-inner">
+      <button class="player-close" id="playerClose" aria-label="Close video">✕</button>
+      <div class="player-video">
+        <video id="playerVideo" controls playsinline preload="metadata"></video>
+      </div>
+      <div class="player-info">
+        <p class="player-sub" id="playerSub"></p>
+        <h3 id="playerTitle"></h3>
+        <p class="player-lang" id="playerLang"></p>
+        <p class="share-label">Share this story</p>
+        <div class="share" id="share"></div>
+        <div class="player-nav">
+          <button class="btn btn-ghost small" id="prevBtn">◀ Previous</button>
+          <button class="btn btn-sun small" id="nextBtn">Next ▶</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
